@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Manrope:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline": "#7e747c",
+            "on-primary-container": "#553757",
+            "outline-variant": "#cfc3cc",
+            "primary-fixed": "#ffd6fe",
+            "primary-fixed-dim": "#e2bae1",
+            "primary": "#745475",
+            "on-tertiary": "#ffffff",
+            "secondary": "#5f5d64",
+            "on-tertiary-container": "#424147",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed": "#2b112f",
+            "inverse-primary": "#e2bae1",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "secondary-fixed-dim": "#c8c5cd",
+            "surface-dim": "#dbd9dd",
+            "tertiary": "#5f5d64",
+            "surface-container-highest": "#e3e2e6",
+            "on-primary-fixed-variant": "#5a3c5d",
+            "surface-container-low": "#f5f3f7",
+            "surface-container": "#efedf1",
+            "surface-container-high": "#e9e7eb",
+            "on-tertiary-fixed-variant": "#47464c",
+            "on-secondary-fixed-variant": "#47464c",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed": "#1b1b20",
+            "tertiary-container": "#afadb4",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#fbf8fc",
+            "secondary-fixed": "#e4e1e9",
+            "on-secondary-container": "#65636a",
+            "inverse-on-surface": "#f2f0f4",
+            "tertiary-fixed": "#e4e1e9",
+            "surface-tint": "#745475",
+            "on-surface-variant": "#4c444b",
+            "primary-container": "#c8a2c8",
+            "inverse-surface": "#303033",
+            "on-secondary-fixed": "#1b1b20",
+            "secondary-container": "#e4e1e9",
+            "on-background": "#1b1b1e",
+            "surface-bright": "#fbf8fc",
+            "on-surface": "#1b1b1e",
+            "error": "#ba1a1a",
+            "surface-variant": "#e3e2e6",
+            "tertiary-fixed-dim": "#c8c5cd",
+            "background": "#fbf8fc"
+          },
+          "fontFamily": {
+            "headline": ["Space Grotesk"],
+            "body": ["Manrope"],
+            "label": ["Space Grotesk"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body { font-family: 'Manrope', sans-serif; }
+    h1, h2, h3, .nav-link { font-family: 'Space Grotesk', sans-serif; }
+    .neo-shadow { box-shadow: 6px 6px 0px 0px rgba(27,27,30,1); }
+    .neo-shadow-sm { box-shadow: 4px 4px 0px 0px rgba(27,27,30,1); }
+    .active-nav { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; }
+  </style>
+</head>
+<body class="bg-surface-container-low text-on-background m-0 p-0">
+<!-- TopNavBar Component -->
+<nav class="flex justify-between items-center w-full px-8 py-6 sticky top-0 z-50 bg-[#F5F3F7] dark:bg-[#1B1B1E] border-b-4 border-[#1B1B1E] shadow-[6px_6px_0px_0px_rgba(27,27,30,1)]">
+<div class="text-2xl font-bold tracking-tighter uppercase text-[#1B1B1E] dark:text-white">MARIYAM SHAIKH</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-headline font-bold text-[#1B1B1E] dark:text-white underline decoration-4 underline-offset-8 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform" href="#">PROJECTS</a>
+<a class="font-headline font-bold text-[#1B1B1E]/70 dark:text-white/70 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform" href="#">EXPERIENCE</a>
+<a class="font-headline font-bold text-[#1B1B1E]/70 dark:text-white/70 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform" href="#">CONTACT</a>
+</div>
+<button class="bg-primary-container text-on-background border-4 border-on-background px-6 py-2 font-headline font-bold uppercase neo-shadow-sm hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all">
+      LET'S CHAT
+    </button>
+</nav>
+<main class="max-w-[1440px] mx-auto px-8 pt-16 pb-32">
+<!-- Hero Section -->
+<header class="mb-24 flex flex-col items-start gap-8">
+<div class="bg-primary px-4 py-1 border-2 border-on-background inline-block">
+<span class="font-label font-medium text-white text-sm uppercase tracking-widest">Case Study — 2024</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-bold tracking-tighter uppercase leading-[0.9] max-w-4xl">
+        Neo-Banking <br/> Interface
+      </h1>
+<p class="text-xl md:text-2xl font-body max-w-2xl leading-relaxed">
+        Redefining the digital wealth experience through hyper-transparency, brutalist aesthetics, and high-velocity interaction patterns.
+      </p>
+</header>
+<!-- Hero Large Image -->
+<section class="mb-32">
+<div class="border-4 border-on-background neo-shadow overflow-hidden bg-on-background aspect-[16/9]">
+<img alt="Project Hero" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Monochrome close-up of high-end smartphone displaying a complex neo-brutalist financial dashboard with sharp purple accents and bold typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG8LGchkdCN1XT0rZYyVk-E_g9yKU2dGcaMVdfHMdzE6Em_JvlI3nc_S4HLfJrELKkE7R3-Uryhab7hbzKeglyt2mzrc8Fqvh1nowJylTUhCcXOLNwRJaKKN8VhOgfFvmUTRakrCyBPCddgv5JNLgZ4UcxzceRcGrcnHlGp4NShGH-pfnQrglW40DcErJ_sJwM9pIfOLg06VHbmoVC2eIyAewET5D_j9rhcZjyP4upTNLMiDyAD-UVxkwVRxm_xB2OxrD1mFRnqnP5"/>
+</div>
+</section>
+<!-- Content Sections: Challenge & Solution -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-32 items-start">
+<!-- Challenge -->
+<section class="md:col-span-5 flex flex-col gap-6">
+<h2 class="text-4xl font-bold tracking-tighter uppercase text-primary border-b-4 border-primary pb-4">
+          THE CHALLENGE
+        </h2>
+<div class="bg-surface-container-lowest border-4 border-on-background p-8 neo-shadow">
+<p class="font-body text-lg leading-relaxed mb-6">
+            The traditional banking landscape is cluttered with soft gradients and friendly illustrations that mask complexity. The challenge was to strip away the "friendliness" and replace it with raw, high-utility honesty.
+          </p>
+<ul class="flex flex-col gap-4 font-body font-medium">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="close">close</span>
+              Overwhelming data density without hierarchy
+            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="close">close</span>
+              Friction in cross-border crypto-to-fiat transfers
+            </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="close">close</span>
+              Lack of visual "soul" in digital asset management
+            </li>
+</ul>
+</div>
+</section>
+<!-- Solution -->
+<section class="md:col-span-7 flex flex-col gap-6">
+<h2 class="text-4xl font-bold tracking-tighter uppercase text-on-background border-b-4 border-on-background pb-4">
+          THE SOLUTION
+        </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-primary-container border-4 border-on-background p-8 neo-shadow">
+<h3 class="font-headline font-bold text-xl uppercase mb-4">Editorial Logic</h3>
+<p class="font-body leading-relaxed">
+              Applying magazine-style layout constraints to financial data. Using negative space and heavy typography to create instant focus on high-priority metrics.
+            </p>
+</div>
+<div class="bg-on-background text-white border-4 border-on-background p-8 neo-shadow">
+<h3 class="font-headline font-bold text-xl uppercase mb-4 text-primary-fixed-dim">Velocity UI</h3>
+<p class="font-body leading-relaxed">
+              Interactive widgets designed for rapid execution. Zero-depth buttons and tactile borders provide immediate feedback for complex transactions.
+            </p>
+</div>
+</div>
+</section>
+</div>
+<!-- Gallery Bento Grid -->
+<section class="mb-32">
+<h2 class="text-4xl font-bold tracking-tighter uppercase mb-12 flex items-center gap-4">
+        INTERFACE GALLERY <span class="h-1 flex-grow bg-on-background"></span>
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6">
+<!-- Main Screen -->
+<div class="md:col-span-2 md:row-span-2 border-4 border-on-background neo-shadow bg-surface-container-highest overflow-hidden group">
+<img alt="Interface 1" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Close-up screen shot of a dark mode banking app with purple data visualizations and bold white numbers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvdxcdU-L20EkAn0IQ2vfkKYmtaD1niwAYYC2H70_wVsRckQgshYOYB3K1j57ERDkKdpLqpvsxxGsFvhEiOcaJPzLecRoNMzRFZZsBW06prHziX_h_JIMyFhj8fkrqljzyLC4M2GkU-6EL9Q3hPWBGD37BNZDNIixQPNu8eLkKACXSmVfG4vf6I0ZTQlGBJZvs1866NBm3Or4mbmROQUWXIEcDOGwyVAi_ZUbKYDUpXtDrBD08fQAWqvRCvOF2PwwiUWX27v8fcZ84"/>
+</div>
+<!-- Card Detail -->
+<div class="md:col-span-2 border-4 border-on-background neo-shadow bg-primary-container overflow-hidden flex items-center justify-center p-12">
+<div class="bg-white border-4 border-on-background p-6 w-full rotate-3 neo-shadow hover:rotate-0 transition-transform cursor-pointer">
+<div class="flex justify-between items-start mb-12">
+<span class="material-symbols-outlined text-4xl" data-icon="contactless">contactless</span>
+<span class="font-headline font-bold">NEO-PLATINUM</span>
+</div>
+<div class="font-headline text-2xl font-bold tracking-widest mb-2">**** **** **** 8802</div>
+<div class="flex justify-between font-label text-xs uppercase">
+<span>Mariyam Shaikh</span>
+<span>12/28</span>
+</div>
+</div>
+</div>
+<!-- Chart Section -->
+<div class="border-4 border-on-background neo-shadow bg-white p-6 flex flex-col justify-between">
+<h4 class="font-headline font-bold uppercase text-sm">Growth Index</h4>
+<div class="flex items-end gap-2 h-24">
+<div class="w-full bg-on-background h-[30%]"></div>
+<div class="w-full bg-primary h-[60%]"></div>
+<div class="w-full bg-on-background h-[45%]"></div>
+<div class="w-full bg-primary-container h-[90%]"></div>
+<div class="w-full bg-on-background h-[55%]"></div>
+</div>
+</div>
+<!-- Icon/Stats -->
+<div class="border-4 border-on-background neo-shadow bg-on-background text-white p-6 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-5xl mb-2 text-primary-fixed-dim" data-icon="bolt" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-headline font-bold text-3xl">0.02ms</span>
+<span class="font-label text-[10px] uppercase opacity-70">Latency Rate</span>
+</div>
+</div>
+</section>
+<!-- Quote/Highlight -->
+<section class="mb-32 flex justify-center py-24 border-y-4 border-on-background bg-primary-container/20">
+<blockquote class="max-w-4xl text-center px-8">
+<p class="text-3xl md:text-5xl font-headline font-bold tracking-tighter uppercase italic leading-tight">
+          "The future of finance isn't soft and round. It's sharp, transparent, and built with technical grit."
+        </p>
+</blockquote>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6 bg-[#C8A2C8] dark:bg-[#745475] border-t-4 border-[#1B1B1E]">
+<div class="text-lg font-bold text-[#1B1B1E]">© 2024 MARIYAM SHAIKH — BUILT WITH GRIT</div>
+<div class="flex gap-8">
+<a class="font-headline font-medium uppercase text-[#1B1B1E]/80 hover:font-bold hover:italic transition-all" href="#">LINKEDIN</a>
+<a class="font-headline font-medium uppercase text-[#1B1B1E]/80 hover:font-bold hover:italic transition-all" href="#">GITHUB</a>
+<a class="font-headline font-medium uppercase text-[#1B1B1E]/80 hover:font-bold hover:italic transition-all" href="#">TWITTER</a>
+<a class="font-headline font-medium uppercase text-[#1B1B1E]/80 hover:font-bold hover:italic transition-all" href="#">DRIBBBLE</a>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Manrope:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#7e747c",
+                    "on-primary-container": "#553757",
+                    "outline-variant": "#cfc3cc",
+                    "primary-fixed": "#ffd6fe",
+                    "primary-fixed-dim": "#e2bae1",
+                    "primary": "#745475",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#5f5d64",
+                    "on-tertiary-container": "#424147",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#2b112f",
+                    "inverse-primary": "#e2bae1",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#c8c5cd",
+                    "surface-dim": "#dbd9dd",
+                    "tertiary": "#5f5d64",
+                    "surface-container-highest": "#e3e2e6",
+                    "on-primary-fixed-variant": "#5a3c5d",
+                    "surface-container-low": "#f5f3f7",
+                    "surface-container": "#efedf1",
+                    "surface-container-high": "#e9e7eb",
+                    "on-tertiary-fixed-variant": "#47464c",
+                    "on-secondary-fixed-variant": "#47464c",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#1b1b20",
+                    "tertiary-container": "#afadb4",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fbf8fc",
+                    "secondary-fixed": "#e4e1e9",
+                    "on-secondary-container": "#65636a",
+                    "inverse-on-surface": "#f2f0f4",
+                    "tertiary-fixed": "#e4e1e9",
+                    "surface-tint": "#745475",
+                    "on-surface-variant": "#4c444b",
+                    "primary-container": "#c8a2c8",
+                    "inverse-surface": "#303033",
+                    "on-secondary-fixed": "#1b1b20",
+                    "secondary-container": "#e4e1e9",
+                    "on-background": "#1b1b1e",
+                    "surface-bright": "#fbf8fc",
+                    "on-surface": "#1b1b1e",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e3e2e6",
+                    "tertiary-fixed-dim": "#c8c5cd",
+                    "background": "#fbf8fc"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Manrope"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #F5F3F7; }
+        h1, h2, h3, .nav-link { font-family: 'Space Grotesk', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .brutalist-card {
+            border: 4px solid #1B1B1E;
+            box-shadow: 6px 6px 0px 0px #1B1B1E;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+        .brutalist-card:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0px 0px #1B1B1E;
+        }
+        .brutalist-card:active {
+            transform: translate(2px, 2px);
+            box-shadow: 0px 0px 0px 0px #1B1B1E;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center w-full px-8 py-6 sticky top-0 z-50 bg-[#F5F3F7] dark:bg-[#1B1B1E] border-b-4 border-[#1B1B1E] shadow-[6px_6px_0px_0px_rgba(27,27,30,1)]">
+<div class="text-2xl font-bold tracking-tighter uppercase text-[#1B1B1E] dark:text-white">
+            MARIYAM SHAIKH
+        </div>
+<nav class="hidden md:flex gap-8">
+<a class="text-[#1B1B1E] dark:text-white underline decoration-4 underline-offset-8 text-sm font-bold tracking-widest hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform uppercase" href="#">PROJECTS</a>
+<a class="text-[#1B1B1E]/70 dark:text-white/70 text-sm font-bold tracking-widest hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform uppercase" href="#">EXPERIENCE</a>
+<a class="text-[#1B1B1E]/70 dark:text-white/70 text-sm font-bold tracking-widest hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform uppercase" href="#">CONTACT</a>
+</nav>
+<button class="bg-primary-container border-4 border-[#1B1B1E] px-6 py-2 font-bold uppercase tracking-tighter shadow-[4px_4px_0px_0px_rgba(27,27,30,1)] hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all">
+            LET'S CHAT
+        </button>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-20">
+<!-- Hero Section -->
+<section class="mb-24 flex flex-col items-start">
+<h1 class="text-7xl md:text-9xl font-bold tracking-tighter uppercase leading-[0.8] mb-8">
+                PROJECTS<br/><span class="text-primary">ARCHIVE</span>
+</h1>
+<div class="max-w-2xl bg-surface-container-lowest border-4 border-on-background p-8 shadow-[6px_6px_0px_0px_#1B1B1E]">
+<p class="text-xl font-medium leading-relaxed italic">
+                    A curated selection of work spanning across digital product design, experimental development, and visual identities produced between 2021 and 2024.
+                </p>
+</div>
+</section>
+<!-- Project Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Featured Project 1 (Large) -->
+<article class="md:col-span-8 brutalist-card bg-surface-container-lowest overflow-hidden group">
+<div class="relative aspect-video border-b-4 border-on-background overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="high-contrast dashboard interface with bold typography and vibrant data visualization elements in a minimalist dark setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf8XSDZ89N6Tr6z4N__j6tQ76tdc68FyuHzzucfbwGxK2xTXXvrybmqbO0qffayor6jeO1fEu-43uppvhluFnsHjClsySBdXfSFWKnoi7xjRf3IqtwzgWTOovo_1_lXtI3zbdULPwzQv_gDx-b4qVHyOPqSiJcjp6rhWxbni1M-sL9QjXMmsrgOgnWn2N26fnyLzB5I57fHHrJeCdFwCivhLIbtz9Hv0boT4MQgB7aXCOn6GaizwwJTlfHaGl_g6lgr7rsxEbxUPXA"/>
+<div class="absolute top-6 left-6 bg-primary-container border-4 border-on-background px-4 py-1 font-bold uppercase text-xs">
+                        FEATURED / 2024
+                    </div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-end mb-4">
+<h2 class="text-4xl font-bold tracking-tighter uppercase">NEO-FINTECH ECOSYSTEM</h2>
+<span class="font-bold text-sm tracking-widest opacity-50 uppercase">UX / UI / WEBAPP</span>
+</div>
+<p class="text-lg max-w-xl mb-6">Complete redesign of a digital banking platform focusing on radical transparency and high-performance financial tracking.</p>
+<a class="inline-flex items-center gap-2 font-bold uppercase tracking-widest border-b-4 border-primary hover:text-primary transition-colors" href="#">
+                        VIEW CASE STUDY <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Small Project 1 -->
+<article class="md:col-span-4 brutalist-card bg-primary-container p-8 flex flex-col justify-between">
+<div>
+<div class="font-bold text-xs uppercase tracking-widest mb-4">IDENTITY / 2023</div>
+<h2 class="text-3xl font-bold tracking-tighter uppercase mb-4 leading-none">BRUTALIST BEATS</h2>
+<p class="font-medium">Visual identity and web presence for an underground electronic music label.</p>
+</div>
+<div class="mt-8 border-4 border-on-background aspect-square overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="abstract monochromatic graphic design with distorted typography and heavy noise texture inspired by 90s zine culture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtvB1NTLToQoPPZKgTbHXurKT2m49g4HposjLP-ooQiugmFeJ-z5SSg6K_AYuK7tccW6jxhChAwQilS7jyZngXWXBuZOZWEADYZhoIaQAVHKHjCZsFSfRGhAcnRjJoG7Qy3F6Ku48t0CIBfA9pfDq9Nl5hTrdGwE9soz1ainAnjMKm_yNgsSOjYwl6GobBvyEqrPmdcg7s_vUhVAH-xsYYVcPHdbL9DF5a67CLDeKk3PG6E3LhhEk7yiDixaXznfa_xxRLWFMNeuNF"/>
+</div>
+</article>
+<!-- Project 2 (Wide) -->
+<article class="md:col-span-12 brutalist-card bg-surface-container-lowest grid md:grid-cols-2">
+<div class="p-12 flex flex-col justify-center border-b-4 md:border-b-0 md:border-r-4 border-on-background">
+<div class="font-bold text-xs uppercase tracking-widest mb-4">E-COMMERCE / 2023</div>
+<h2 class="text-5xl font-bold tracking-tighter uppercase mb-6 leading-none">OBJECTS OF<br/>DESIRE</h2>
+<p class="text-xl font-medium mb-8">An experimental boutique shop exploring the intersection of 3D rendering and headless commerce architecture.</p>
+<div class="flex flex-wrap gap-3">
+<span class="bg-secondary-container border-2 border-on-background px-3 py-1 font-bold text-xs uppercase tracking-widest">NEXT.JS</span>
+<span class="bg-secondary-container border-2 border-on-background px-3 py-1 font-bold text-xs uppercase tracking-widest">THREE.JS</span>
+<span class="bg-secondary-container border-2 border-on-background px-3 py-1 font-bold text-xs uppercase tracking-widest">STRIPE</span>
+</div>
+</div>
+<div class="h-full min-h-[400px]">
+<img class="w-full h-full object-cover" data-alt="close-up of a sleek minimalist designer watch on a stark white background with sharp architectural shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFmVQHnzw9DrWrld3UYCE9ZFeeOxNwFn-ETQR2hfnUsJIZ3D2UNmMTjuQ6OcnY-8crQda6sqR3NM3m4Ra0rBM0QDJaYQyCYG3MGcyBq4a4xgotBAIRnHFdZ5RES3Lf429ed3vAbWHyZAvDDdLdD1unvnXvLbPqQA9jK3KoO5n0S71rFTL6Y3by5NdF8qb91o-xzQ2YiAqT6JIfAFxpduy9Jn_RW0EXQDbuB2Vzd4qB_PC3rYZZkYXhWu-yHI4PExG0h3JzhULCW6g7"/>
+</div>
+</article>
+<!-- Project 3 -->
+<article class="md:col-span-6 brutalist-card bg-[#E2BAE1]">
+<div class="aspect-video overflow-hidden border-b-4 border-on-background">
+<img class="w-full h-full object-cover" data-alt="clean coding environment on a laptop screen with aesthetic neon syntax highlighting and soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0W3jmaS5cJwxM4QbKkllPzNSqfDxAavDlu4h5Rt7Z3bj0JHClUE_a_oz58zlueFAXKeQNF0HAxZHTK1hB0ADiv_y2smH9q_5RrkaUmHfQT4LdiuoPc3IkrC68Pm_cor5qV5MbCJnR2qeAh-VwgCLaUg-Cfjj6bmwTrJa3bg8yH7q2n-smFPscXy4YPeisc-Xh3SIP6oc6Z8GOWKunLwCV-qK70TxdP04HHSONd-Wi_MaQ-Hfmo2qDCO3qL1FhS1K6FNOSBvh5nvRm"/>
+</div>
+<div class="p-8">
+<div class="font-bold text-xs uppercase tracking-widest mb-2">OPEN SOURCE / 2022</div>
+<h2 class="text-3xl font-bold tracking-tighter uppercase mb-4">GHOST-THEME ENGINE</h2>
+<p class="font-medium mb-6">A lightweight, blazing-fast CSS framework designed specifically for headless CMS deployments.</p>
+</div>
+</article>
+<!-- Project 4 -->
+<article class="md:col-span-6 brutalist-card bg-surface-container-lowest">
+<div class="aspect-video overflow-hidden border-b-4 border-on-background">
+<img class="w-full h-full object-cover grayscale" data-alt="dynamic geometric abstract 3D shapes with pastel purple and grey textures floating in a clean architectural space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsWT1RXGpSBQQKlTRPKcMoy82MdBZYIHdB_DkSQmy_9JwhvCZzTAAXM4PYvV9pezpqRbIdSzmSeDWixnyCbYO9cgvshRX5pKsCe7oRHXToYCGF5vfJeJT_HkpUZKj3iL9_lei87r6SHm44RZ3rMqTZWo7DIOC_dcDykvlgZpwy2wh-2offq77QDKMMjnetQwvo6aDxB8q3adl9u6INLKPUQqrljpNE5w_dSYOsuLuiJ0JqH7QAbXlK-3LjMLwVWtK2sK2BDLsmXmH-"/>
+</div>
+<div class="p-8">
+<div class="font-bold text-xs uppercase tracking-widest mb-2">3D ART / 2022</div>
+<h2 class="text-3xl font-bold tracking-tighter uppercase mb-4">DIGITAL TACTILITY</h2>
+<p class="font-medium mb-6">A study of physical textures translated into digital environments through custom shaders and lighting rigs.</p>
+</div>
+</article>
+</div>
+<!-- Archive List Section (Staircase Layout) -->
+<section class="mt-32">
+<h3 class="text-4xl font-bold tracking-tighter uppercase mb-12 border-b-4 border-on-background inline-block">PREVIOUS EXPLORATIONS</h3>
+<div class="flex flex-col gap-4">
+<div class="group brutalist-card bg-surface-container-lowest p-6 flex justify-between items-center ml-0">
+<div class="flex items-center gap-8">
+<span class="font-bold text-primary font-headline">01</span>
+<h4 class="text-2xl font-bold uppercase tracking-tight">Krypton Mobile App</h4>
+</div>
+<div class="flex items-center gap-12">
+<span class="hidden md:block font-medium opacity-60 uppercase text-sm tracking-widest">Product Design</span>
+<span class="font-bold uppercase text-sm tracking-widest">2021</span>
+</div>
+</div>
+<div class="group brutalist-card bg-surface-container-lowest p-6 flex justify-between items-center ml-4 md:ml-12">
+<div class="flex items-center gap-8">
+<span class="font-bold text-primary font-headline">02</span>
+<h4 class="text-2xl font-bold uppercase tracking-tight">Vanguard Portfolio</h4>
+</div>
+<div class="flex items-center gap-12">
+<span class="hidden md:block font-medium opacity-60 uppercase text-sm tracking-widest">Web Development</span>
+<span class="font-bold uppercase text-sm tracking-widest">2021</span>
+</div>
+</div>
+<div class="group brutalist-card bg-surface-container-lowest p-6 flex justify-between items-center ml-8 md:ml-24">
+<div class="flex items-center gap-8">
+<span class="font-bold text-primary font-headline">03</span>
+<h4 class="text-2xl font-bold uppercase tracking-tight">Modular Design System</h4>
+</div>
+<div class="flex items-center gap-12">
+<span class="hidden md:block font-medium opacity-60 uppercase text-sm tracking-widest">System Design</span>
+<span class="font-bold uppercase text-sm tracking-widest">2020</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-40 mb-20 bg-on-background text-surface p-16 text-center">
+<h2 class="text-5xl md:text-7xl font-bold tracking-tighter uppercase mb-8">HAVE A PROJECT<br/>IN MIND?</h2>
+<p class="text-xl mb-12 max-w-xl mx-auto opacity-80">I am currently accepting new freelance opportunities and collaborative projects for late 2024.</p>
+<button class="bg-primary-container text-on-background border-4 border-surface px-12 py-4 font-bold uppercase text-xl tracking-tighter shadow-[8px_8px_0px_0px_#745475] hover:translate-x-[-4px] hover:translate-y-[-4px] hover:shadow-[12px_12px_0px_0px_#745475] transition-all">
+                START A CONVERSATION
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6 bg-[#C8A2C8] dark:bg-[#745475] border-t-4 border-[#1B1B1E]">
+<div class="text-lg font-bold text-[#1B1B1E] uppercase tracking-tighter">
+            © 2024 MARIYAM SHAIKH — BUILT WITH GRIT
+        </div>
+<div class="flex gap-8">
+<a class="text-[#1B1B1E]/80 text-sm font-medium uppercase tracking-widest hover:italic transition-all" href="#">LINKEDIN</a>
+<a class="text-[#1B1B1E]/80 text-sm font-medium uppercase tracking-widest hover:italic transition-all" href="#">GITHUB</a>
+<a class="text-[#1B1B1E]/80 text-sm font-medium uppercase tracking-widest hover:italic transition-all" href="#">TWITTER</a>
+<a class="text-[#1B1B1E]/80 text-sm font-medium uppercase tracking-widest hover:italic transition-all" href="#">DRIBBBLE</a>
+</div>
+</footer>
+</body></html>

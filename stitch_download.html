@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MARIYAM SHAIKH | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;900&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#5f5d64",
+                        "primary-container": "#c8a2c8",
+                        "primary-fixed": "#ffd6fe",
+                        "tertiary-fixed": "#e4e1e9",
+                        "inverse-primary": "#e2bae1",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#e4e1e9",
+                        "on-secondary-container": "#65636a",
+                        "outline": "#7e747c",
+                        "background": "#fbf8fc",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fbf8fc",
+                        "surface-container-highest": "#e3e2e6",
+                        "on-tertiary-container": "#424147",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c5cd",
+                        "on-secondary-fixed": "#1b1b20",
+                        "on-primary-fixed-variant": "#5a3c5d",
+                        "surface-container-high": "#e9e7eb",
+                        "secondary-fixed-dim": "#c8c5cd",
+                        "surface-container-low": "#f5f3f7",
+                        "secondary": "#5f5d64",
+                        "on-primary-fixed": "#2b112f",
+                        "on-secondary-fixed-variant": "#47464c",
+                        "surface-bright": "#fbf8fc",
+                        "on-surface": "#1b1b1e",
+                        "on-tertiary-fixed": "#1b1b20",
+                        "on-background": "#1b1b1e",
+                        "surface-variant": "#e3e2e6",
+                        "inverse-surface": "#303033",
+                        "on-tertiary-fixed-variant": "#47464c",
+                        "outline-variant": "#cfc3cc",
+                        "on-surface-variant": "#4c444b",
+                        "primary": "#745475",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#e4e1e9",
+                        "inverse-on-surface": "#f2f0f4",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#553757",
+                        "surface-tint": "#745475",
+                        "tertiary-container": "#afadb4",
+                        "primary-fixed-dim": "#e2bae1",
+                        "surface-container": "#efedf1",
+                        "surface-dim": "#dbd9dd"
+                    },
+                    "borderRadius": {
+                        "none": "0px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Space Grotesk", "monospace"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fbf8fc; color: #1b1b1e; }
+        .brutal-border { border: 4px solid #1b1b1e; }
+        .brutal-shadow { shadow: 6px 6px 0px 0px #1b1b1e; }
+        .headline-font { font-family: 'Space Grotesk', sans-serif; font-weight: 700; text-transform: uppercase; }
+        .label-font { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="flex justify-between items-center w-full px-8 py-6 sticky top-0 z-50 bg-[#F5F3F7] dark:bg-zinc-900 border-b-4 border-[#1B1B1E] dark:border-white shadow-[6px_6px_0px_0px_rgba(27,27,30,1)]">
+<div class="text-2xl font-black text-[#1B1B1E] dark:text-white tracking-tighter headline-font">
+            MARIYAM SHAIKH
+        </div>
+<div class="hidden md:flex gap-10">
+<a class="font-['Space_Grotesk'] font-bold uppercase tracking-tighter text-[#745475] underline decoration-4 underline-offset-8 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform active:translate-x-[2px] active:translate-y-[2px]" href="#projects">PROJECTS</a>
+<a class="font-['Space_Grotesk'] font-bold uppercase tracking-tighter text-[#1B1B1E] dark:text-zinc-300 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform active:translate-x-[2px] active:translate-y-[2px]" href="#experience">EXPERIENCE</a>
+<a class="font-['Space_Grotesk'] font-bold uppercase tracking-tighter text-[#1B1B1E] dark:text-zinc-300 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform active:translate-x-[2px] active:translate-y-[2px]" href="#about">ABOUT</a>
+<a class="font-['Space_Grotesk'] font-bold uppercase tracking-tighter text-[#1B1B1E] dark:text-zinc-300 hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform active:translate-x-[2px] active:translate-y-[2px]" href="#contact">CONTACT</a>
+</div>
+<button class="bg-primary-container brutal-border px-6 py-2 headline-font text-on-primary-container shadow-[6px_6px_0px_0px_rgba(27,27,30,1)] hover:-translate-x-1 hover:-translate-y-1 transition-all active:translate-x-0 active:translate-y-0 active:shadow-none">
+            HIRE ME
+        </button>
+</nav>
+<main class="max-w-7xl mx-auto px-4 sm:px-8 py-16 space-y-32">
+<!-- 1. Asymmetric Hero -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start pt-12">
+<div class="md:col-span-8">
+<span class="label-font text-sm uppercase tracking-widest text-primary font-bold mb-4 block">UI/UX DESIGNER &amp; DEVELOPER</span>
+<h1 class="text-6xl md:text-9xl headline-font leading-[0.85] tracking-tighter mb-8">
+                    MARIYAM<br/>SHAIKH
+                </h1>
+<p class="body-lg text-xl md:max-w-xl leading-relaxed mb-10">
+                    Architecting digital experiences through raw honesty and editorial precision. Specialized in brutalist interfaces that command attention and drive conversion.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary-container brutal-border px-8 py-4 headline-font text-xl shadow-[8px_8px_0px_0px_rgba(27,27,30,1)] hover:-translate-x-1 hover:-translate-y-1 transition-all">
+                        VIEW MY WORK
+                    </button>
+</div>
+</div>
+<div class="md:col-span-4 mt-12 md:mt-0 relative">
+<div class="brutal-border bg-on-background w-full aspect-square shadow-[12px_12px_0px_0px_#C8A2C8]">
+<img alt="Portrait of Mariyam Shaikh" class="w-full h-full object-cover grayscale brightness-90 contrast-125" data-alt="Professional portrait of a South Asian woman with confident expression in a high-contrast black and white editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHwIq_a9RkpR7rPjnBZAWaHpw-VwE90h6WwyhTJ1dBCFCS9wBq1oysKLgM8oxKni0X85Uf52nkRE9NjnJo4czotgBZmkRnb74ajATbSbCxBlabmqMcGJJrU9p6_Wq-jp8kfSFIGuQE43Wr_THyECAo9diW4VaUq8QjFVDGNa235npdmuu2Jzj-4AtTgaZrAgxdq93YhbLxQwZJiE4Mx_AlnqjEv9UIqukjfKd1d2u--VCYfDlnh3mrBkR_qlJn6b-lciMg9Kn-HQwl"/>
+</div>
+</div>
+</section>
+<!-- 2. Projects Grid (Bento Style) -->
+<section id="projects">
+<div class="flex justify-between items-end mb-12">
+<h2 class="text-5xl headline-font tracking-tighter">SELECTED<br/>PROJECTS</h2>
+<span class="label-font font-bold text-on-surface opacity-50 uppercase tracking-widest hidden md:block">( 04 TOTAL )</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Large Project 1 -->
+<div class="md:col-span-3 brutal-border p-8 bg-surface-container-lowest shadow-[8px_8px_0px_0px_rgba(27,27,30,1)] group cursor-pointer hover:bg-primary-container transition-colors">
+<div class="flex justify-between items-start mb-16">
+<div>
+<span class="label-font text-xs font-bold uppercase mb-2 block">Fintech / 2024</span>
+<h3 class="text-4xl headline-font">NEO-BANKING<br/>INTERFACE</h3>
+</div>
+<span class="material-symbols-outlined text-4xl">arrow_outward</span>
+</div>
+<div class="w-full h-64 brutal-border overflow-hidden">
+<img alt="Fintech Interface Design" class="w-full h-full object-cover" data-alt="Abstract minimalist design featuring geometric shapes in pastel purple and charcoal gray with sharp shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX67exHFsfmQDblaR7q3zk75CZPJYge5H1qUqcib5LQX_zcNFzFrqvusaAOoVsgTQCSwdqLjCkQlPEOywISsG_z7_BovSk3hXe0mT8cAaoQiFsiyWDMZrECQKJ5F3Nqwd2B_9F7Q4eL0RI9inDJ2l2yGygBtnLNuzEsOTgHmJ9fDzonUfFPzpFbtn3tXx3zY8pus1BAH7dBArtKcYNLfEzFIL7OoPlKzYEdqA0kIdU9mSBpTNY9hWJdezpLVzsLZM3OlI9IObxM4Us"/>
+</div>
+</div>
+<!-- Small Project 2 -->
+<div class="md:col-span-1 brutal-border p-8 bg-on-background text-surface-container-low shadow-[8px_8px_0px_0px_#C8A2C8] group cursor-pointer">
+<div class="flex flex-col h-full justify-between">
+<h3 class="text-2xl headline-font">ZINE ARCHIVE</h3>
+<div>
+<span class="label-font text-xs font-bold uppercase mb-4 block">E-Commerce / 2023</span>
+<p class="body-sm opacity-80 mb-6">A digital repository for underground architecture publications.</p>
+<span class="material-symbols-outlined text-3xl">arrow_right_alt</span>
+</div>
+</div>
+</div>
+<!-- Medium Project 3 -->
+<div class="md:col-span-2 brutal-border p-8 bg-primary-container shadow-[8px_8px_0px_0px_rgba(27,27,30,1)] group cursor-pointer">
+<div class="aspect-video brutal-border mb-6 overflow-hidden bg-white">
+<img alt="Retrotech project" class="w-full h-full object-cover grayscale" data-alt="Close up of vintage computer parts and circuit boards in a monochromatic aesthetic with high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB36c_SXsCmGIG_RwqM6AE6V5H4b5gBTFxeacuaLOH9__SVLaYy5V81kFBAlO9vA3tF94fwY0vaCyn_6IvppjLwXMv5TVyTqeGLmFx0WYsnSNfPobIxbIC7Z5N3w_76k5pcZXJWrhdb_4CU8uCpydKbqv-Tlob5CaIXsZ4mpshmOW56uAZyQ_AcmEee0V3lo8P4T207tD5aZdCOffft3LodrgRqLfZvohb1ymv0tx9cjOMlJS03fryKxPuXkzaiBaBumAoeD9GBeG-o"/>
+</div>
+<h3 class="text-3xl headline-font">CIRCUIT FLOW</h3>
+<span class="label-font text-xs font-bold uppercase block mt-2">Product Design</span>
+</div>
+<!-- Medium Project 4 -->
+<div class="md:col-span-2 brutal-border p-8 bg-surface-container-lowest shadow-[8px_8px_0px_0px_rgba(27,27,30,1)] group cursor-pointer hover:bg-secondary-container transition-colors">
+<div class="flex flex-col justify-between h-full">
+<h3 class="text-3xl headline-font">URBAN<br/>MONOGRAPH</h3>
+<div class="mt-12 flex justify-between items-end">
+<p class="body-md max-w-[200px]">Interactive editorial site for an architectural photography collection.</p>
+<span class="material-symbols-outlined text-4xl">add_circle</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Experience -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8" id="experience">
+<div class="md:col-span-4">
+<h2 class="text-5xl headline-font tracking-tighter sticky top-32">PROFESSIONAL<br/>TRAJECTORY</h2>
+</div>
+<div class="md:col-span-8 space-y-0">
+<!-- Item 1 -->
+<div class="brutal-border p-10 bg-surface-container-lowest shadow-[8px_8px_0px_0px_rgba(27,27,30,1)] mb-8">
+<div class="flex flex-col md:flex-row justify-between mb-6 border-b-4 border-on-background pb-6">
+<div>
+<h3 class="text-2xl headline-font">SENIOR UI DESIGNER</h3>
+<p class="label-font font-bold text-primary">STUDIO ARCHETYPE</p>
+</div>
+<span class="label-font font-bold mt-2 md:mt-0">2022 — PRESENT</span>
+</div>
+<ul class="space-y-4 body-lg">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Led redesign of core mobile platform, increasing user retention by 42%.</span>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Developed internal design system documented with 100+ shared components.</span>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Mentored junior designers in adopting neo-brutalist and editorial methodologies.</span>
+</li>
+</ul>
+</div>
+<!-- Item 2 -->
+<div class="brutal-border p-10 bg-surface-container-low shadow-[8px_8px_0px_0px_rgba(27,27,30,1)] mb-8">
+<div class="flex flex-col md:flex-row justify-between mb-6 border-b-4 border-on-background pb-6">
+<div>
+<h3 class="text-2xl headline-font">UX DEVELOPER</h3>
+<p class="label-font font-bold text-primary">KINETIC DIGITAL</p>
+</div>
+<span class="label-font font-bold mt-2 md:mt-0">2020 — 2022</span>
+</div>
+<ul class="space-y-4 body-lg opacity-80">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Bridged the gap between high-fidelity design and performant React code.</span>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Executed interactive animations and state-driven UI for e-commerce clients.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 4. Skills -->
+<section class="bg-on-background p-12 text-surface-container-low brutal-border shadow-[12px_12px_0px_0px_#C8A2C8]">
+<h2 class="text-4xl headline-font mb-16 text-center">CORE COMPETENCIES</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="space-y-6">
+<h4 class="label-font font-bold border-b-2 border-primary-container pb-2 uppercase text-primary-container">Design</h4>
+<ul class="space-y-2 label-font text-sm uppercase">
+<li>Visual Identity</li>
+<li>UI Systems</li>
+<li>Typography</li>
+<li>Prototyping</li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="label-font font-bold border-b-2 border-primary-container pb-2 uppercase text-primary-container">Technical</h4>
+<ul class="space-y-2 label-font text-sm uppercase">
+<li>React / Next.js</li>
+<li>Tailwind CSS</li>
+<li>Motion Graphics</li>
+<li>Three.js</li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="label-font font-bold border-b-2 border-primary-container pb-2 uppercase text-primary-container">Strategy</h4>
+<ul class="space-y-2 label-font text-sm uppercase">
+<li>User Research</li>
+<li>Wireframing</li>
+<li>Accessibility</li>
+<li>Product Roadmap</li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="label-font font-bold border-b-2 border-primary-container pb-2 uppercase text-primary-container">Tools</h4>
+<ul class="space-y-2 label-font text-sm uppercase">
+<li>Figma</li>
+<li>Adobe CC</li>
+<li>VS Code</li>
+<li>Blender</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 5. About -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center" id="about">
+<div class="md:col-span-5 order-2 md:order-1">
+<blockquote class="text-4xl md:text-5xl headline-font leading-tight">
+                    "GOOD DESIGN IS NOT AN APOLOGY. IT IS A <span class="bg-primary-container text-on-primary-container px-2">STATEMENT</span> OF INTENT."
+                </blockquote>
+</div>
+<div class="md:col-span-7 order-1 md:order-2">
+<div class="brutal-border p-8 bg-surface-container-lowest shadow-[8px_8px_0px_0px_rgba(27,27,30,1)]">
+<h3 class="text-2xl headline-font mb-6">PHILOSOPHY</h3>
+<div class="space-y-6 body-lg leading-relaxed">
+<p>
+                            I believe in the beauty of functionality. Influenced by international typographic style and brutalist architecture, my work strips away the unnecessary to reveal the core purpose of a product. 
+                        </p>
+<p>
+                            With a background in both fine arts and computer science, I approach every project as a balance between aesthetic authority and technical rigor. I don't just build websites; I build digital landmarks.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Contact CTA -->
+<section class="py-20 text-center" id="contact">
+<div class="max-w-4xl mx-auto brutal-border bg-primary-container p-16 shadow-[16px_16px_0px_0px_rgba(27,27,30,1)] relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-5xl md:text-7xl headline-font mb-8">START A<br/>PROJECT?</h2>
+<p class="body-lg mb-12 max-w-lg mx-auto font-bold uppercase">Open for collaborations and freelance opportunities for 2024-2025.</p>
+<a class="inline-block bg-on-background text-surface-container-lowest brutal-border px-12 py-6 headline-font text-2xl shadow-[8px_8px_0px_0px_#ffffff] hover:-translate-x-1 hover:-translate-y-1 transition-all active:translate-x-0 active:translate-y-0 active:shadow-none" href="mailto:hello@mariyamshaikh.com">
+                        GET IN TOUCH
+                    </a>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-10 -right-10 opacity-10 rotate-12">
+<span class="material-symbols-outlined text-[300px]" style="font-variation-settings: 'FILL' 1;">send</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 gap-6 bg-[#C8A2C8] dark:bg-[#745475] text-[#1B1B1E] dark:text-white border-t-4 border-[#1B1B1E] dark:border-white">
+<div class="font-black text-lg headline-font">
+            MARIYAM SHAIKH
+        </div>
+<div class="font-['Space_Grotesk'] font-bold uppercase text-xs tracking-widest opacity-80">
+            © 2024 MARIYAM SHAIKH — ALL RIGHTS RESERVED
+        </div>
+<div class="flex gap-8">
+<a class="font-['Space_Grotesk'] font-bold uppercase text-sm tracking-widest text-[#1B1B1E] dark:text-white hover:italic transition-all" href="#">LINKEDIN</a>
+<a class="font-['Space_Grotesk'] font-bold uppercase text-sm tracking-widest text-[#1B1B1E] dark:text-white hover:italic transition-all" href="#">GITHUB</a>
+<a class="font-['Space_Grotesk'] font-bold uppercase text-sm tracking-widest text-[#1B1B1E] dark:text-white hover:italic transition-all" href="#">TWITTER</a>
+<a class="font-['Space_Grotesk'] font-bold uppercase text-sm tracking-widest text-[#1B1B1E] dark:text-white hover:italic transition-all" href="#">DRIBBBLE</a>
+</div>
+</footer>
+</body></html>

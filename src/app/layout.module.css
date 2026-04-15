@@ -1,0 +1,107 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1.5rem 2rem;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: var(--surface-container-low);
+    border-bottom: var(--stroke-width) solid var(--on-background);
+    box-shadow: 6px 6px 0px 0px rgba(27, 27, 30, 1);
+}
+
+.navBrand {
+    font-size: 1.5rem;
+    font-weight: 900;
+    font-family: var(--font-space-grotesk), sans-serif;
+    letter-spacing: -0.05em;
+}
+
+.navLinks {
+    display: none;
+    gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+    .navLinks {
+        display: flex;
+    }
+}
+
+.navLinks a {
+    font-family: var(--font-space-grotesk), sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--on-background);
+    text-decoration: none;
+    letter-spacing: -0.05em;
+    transition: transform 0.1s ease;
+}
+
+.navLinks a.activeLink {
+    color: var(--primary);
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 8px;
+}
+
+.navLinks a:hover {
+    transform: translate(-2px, -2px);
+}
+
+.navLinks a:active {
+    transform: translate(2px, 2px);
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 2rem;
+    background-color: var(--primary-container);
+    border-top: var(--stroke-width) solid var(--on-background);
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .footer {
+        flex-direction: row;
+    }
+}
+
+.footerBrand {
+    font-family: var(--font-space-grotesk), sans-serif;
+    font-weight: 900;
+    font-size: 1.125rem;
+}
+
+.footerCopy {
+    font-family: var(--font-space-grotesk), monospace;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.footerLinks {
+    display: flex;
+    gap: 2rem;
+}
+
+.footerLinks a {
+    font-family: var(--font-space-grotesk), monospace;
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    color: var(--on-background);
+    text-decoration: none;
+}
+
+.footerLinks a:hover {
+    font-style: italic;
+}
